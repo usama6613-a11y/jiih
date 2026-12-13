@@ -1,0 +1,6 @@
+{
+  "name": "Duck Brigade: Bridge Rush",
+  "description": "A vibrant 2.5D cartoon bridge crowd-shooter game featuring helmeted duck squads, numbered barrels, upgrade crates, and multi-frame sprite sheet animations.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
